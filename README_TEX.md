@@ -1,15 +1,15 @@
-# AI-asistovaný vývoj — pravidla pro projekty (sloučený draft)
+# AI-asistovaný vývoj — pravidla pro projekty
 
 Interní směrnice (závazná část A) + best practices (část B) pro AI-asistovaný vývoj,
 rozdělené pro dlouhodobé/zavedené a nové projekty.
 
-> **Stav: DRAFT.** Vše je sloučeno do jediného `ai-rules.tex` kvůli snazší ruční revizi.
-> Po zamrznutí draftu lze opět rozdělit na `sekce/*.tex` (sekce jsou v souboru
+> **Struktura.** Vše je v jediném `ai-rules.tex` kvůli snazší ruční revizi.
+> V případě potřeby lze rozdělit na `sekce/*.tex` (sekce jsou v souboru
 > vyznačené komentáři `% SEKCE: ...`).
 
 ## Obsah
 
-- **Část A** — závazná pravidla (vč. A1.7: data pod NDA a nedůvěryhodné AI nástroje)
+- **Část A** — závazná pravidla (vč. A1.8: data pod NDA a nedůvěryhodné AI nástroje)
 - **Část B** — doporučení (vč. B4: rozhodovací škála režimů práce s AI pod NDA)
 - Onboarding checklisty, kategorizace projektu, šablona ADR
 
